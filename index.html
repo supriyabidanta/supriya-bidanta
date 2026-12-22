@@ -92,9 +92,6 @@
           <li class="nav-item"><a class="nav-link" href="#talks">Talks</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           <li class="nav-item ms-2">
-            <a class="btn btn-outline-light btn-sm" href="Supriya-Bidanta-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-          </li>
-          <li class="nav-item ms-2">
             <div class="form-check form-switch ms-2">
               <input class="form-check-input" type="checkbox" id="darkToggle" aria-label="Toggle dark mode">
               <label class="form-check-label text-white-50" for="darkToggle" style="font-size:.85rem">Dark</label>
@@ -133,7 +130,7 @@
         <div class="row align-items-center">
           <div class="col-lg-8" data-aos="fade-up">
             <h2 class="section-title">About</h2>
-            <p>I’m a Ph.D. candidate in Bioengineering at Indiana University (CNS). My work integrates biology, mathematics and machine learning to analyze single-cell and spatial transcriptomics data, construct mechanistic and multiscale models, and develop computational tools for translational research in cancer, immunology and aging.</p>
+            <p>I’m a Ph.D. student in Bioengineering at Indiana University (CNS). My work integrates biology, mathematics and machine learning to analyze single-cell and spatial transcriptomics data, construct mechanistic and multiscale models, and develop computational tools for translational research in cancer, immunology and aging.</p>
 
             <div class="row mt-4">
               <div class="col-sm-6">
@@ -159,7 +156,7 @@
               <h6 class="mb-2">Quick facts</h6>
               <p class="mb-1"><strong>Location:</strong> Bloomington, Indiana</p>
               <p class="mb-1"><strong>Email:</strong> <a href="mailto:supriyabidanta21@gmail.com">supriyabidanta21@gmail.com</a></p>
-              <p class="mb-1"><strong>ORCID:</strong> — 0000-0002-2142-983X</p>
+              <p class="mb-1"><strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-2142-983X" target="_blank">0000-0002-2142-983X</a></p>
               <p class="mb-1"><strong>GitHub:</strong> <a href="https://github.com/supriyabidanta" target="_blank">github.com/supriyabidanta</a></p>
             </div>
           </div>
@@ -171,19 +168,17 @@
     <section id="projects">
       <div class="container">
         <h2 class="section-title">Selected Projects</h2>
-        <p class="muted">Click any project to view more details or the code/demo.</p>
+        <p class="muted">Selected research and course projects.</p>
 
         <div class="row g-4 mt-3">
           <!-- Project Card example: update image, description and links -->
           <div class="col-md-4" data-aos="fade-up">
             <div class="card card-project">
-              <img src="images/project_1.jpg" alt="Breast cancer project screenshot" class="project-img" loading="lazy">
               <div class="card-body">
                 <h5 class="card-title">Breast Cancer Classification</h5>
-                <p class="card-text">CNN-ResNet + DC-GAN synthetic augmentation — improved classification to 86% accuracy. Preprocessing, augmentation, and training scripts available.</p>
+                <p class="card-text">CNNs that detect invasive ductal carcinoma in tissue patches. The best model reached an average AUC of 0.92 on unseen patients in five-fold cross-validation.</p>
                 <div class="d-flex gap-2">
-                  <a href="https://github.com/supriyabidanta/breast-cnn" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fab fa-github"></i> Code</a>
-                  <a href="#" class="btn btn-outline-secondary btn-sm" target="_blank"><i class="fas fa-chart-bar"></i> Results</a>
+                  <a href="https://github.com/supriyabidanta/IDC-Classification-DeepLearning" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fab fa-github"></i> Code</a>
                 </div>
               </div>
             </div>
@@ -191,28 +186,18 @@
 
           <div class="col-md-4" data-aos="fade-up" data-aos-delay="80">
             <div class="card card-project">
-              <img src="images/project_2.jpg" alt="Drug synergy" class="project-img" loading="lazy">
               <div class="card-body">
                 <h5 class="card-title">Drug Synergy Prediction (GNN)</h5>
                 <p class="card-text">GNN-based framework integrating molecular descriptors and expression data. Validated with LODO cross-validation.</p>
-                <div class="d-flex gap-2">
-                  <a href="https://github.com/supriyabidanta/drug-synergy-gnn" class="btn btn-outline-primary btn-sm" target="_blank"><i class="fab fa-github"></i> Code</a>
-                  <a href="#" class="btn btn-outline-secondary btn-sm">Paper</a>
-                </div>
               </div>
             </div>
           </div>
 
           <div class="col-md-4" data-aos="fade-up" data-aos-delay="160">
             <div class="card card-project">
-              <img src="images/project_3.jpg" alt="Zebrafish scRNA-seq" class="project-img" loading="lazy">
               <div class="card-body">
                 <h5 class="card-title">Zebrafish scRNA-seq — Vaping Effects</h5>
                 <p class="card-text">scRNA-seq analysis of embryos exposed to flavored vaping liquids — identified 2,700+ DEGs with pathway enrichment results.</p>
-                <div class="d-flex gap-2">
-                  <a href="#" class="btn btn-outline-primary btn-sm">Notebook</a>
-                  <a href="#" class="btn btn-outline-secondary btn-sm">Supplement</a>
-                </div>
               </div>
             </div>
           </div>
@@ -243,8 +228,14 @@
             </div>
 
             <!-- More publications -->
+            <div class="pub-card" data-aos="fade-up">
+              <h5>Börner K, Blood PD, Silverstein JC, ..., <strong>Bidanta S</strong>, ..., Herr II BW.</h5>
+              <div class="pub-meta mb-2"><em>Human BioMolecular Atlas Program (HuBMAP): 3D Human Reference Atlas construction and usage.</em> Nature Methods, 2025</div>
+              <a href="https://doi.org/10.1038/s41592-024-02563-5" class="btn btn-sm btn-outline-primary" target="_blank">DOI</a>
+            </div>
+
             <div class="pub-card" data-aos="fade-up" data-aos-delay="80">
-              <h5><strong>Bergman D</strong>, Marazzi L, Chowkwale M, Maheshvare MD, <strong>Bidanta S</strong> et al.</h5>
+              <h5>Bergman D, Marazzi L, Chowkwale M, Maheshvare MD, <strong>Bidanta S</strong> et al.</h5>
               <div class="pub-meta mb-2"><em>PhysiPKPD: A pharmacokinetics and pharmacodynamics module for PhysiCell.</em> GigaByte, 2022</div>
               <div class="d-flex gap-2">
                 <a href="https://doi.org/10.46471/gigabyte.72" class="btn btn-sm btn-outline-primary" target="_blank">DOI</a>
@@ -259,9 +250,7 @@
             <!-- Short publication stats / filters -->
             <div class="card p-3">
               <h6 class="mb-2">Publications</h6>
-              <p class="mb-1"><strong>Total (selected):</strong> 4</p>
               <p class="mb-1"><strong>HIGHLIGHT:</strong> Functional tissue units (Nature Commun.)</p>
-              <a href="#" class="btn btn-outline-primary btn-sm">Full list (CV)</a>
             </div>
           </div>
         </div>
@@ -317,24 +306,16 @@
         <h2 class="section-title">Contact</h2>
         <div class="row">
           <div class="col-md-6" data-aos="fade-up">
-            <p class="muted">I’m open to collaborations, speaking invitations, and research discussions. Fill the form or email directly.</p>
+            <p class="muted">I’m open to collaborations, speaking invitations, and research discussions. Email is the best way to reach me.</p>
 
-            <!-- This form is static: replace action with your Formspree or EmailJS endpoint -->
-            <form id="contactForm" action="https://formspree.io/f/your-id" method="POST" class="mt-3">
-              <div class="mb-2"><label class="form-label">Name</label><input name="name" class="form-control" required aria-label="Your name"></div>
-              <div class="mb-2"><label class="form-label">Email</label><input name="email" type="email" class="form-control" required aria-label="Your email"></div>
-              <div class="mb-2"><label class="form-label">Message</label><textarea name="message" class="form-control" rows="4" required aria-label="Your message"></textarea></div>
-              <button class="btn btn-primary">Send message</button>
-            </form>
           </div>
 
           <div class="col-md-6" data-aos="fade-left">
             <div class="card p-3">
               <h6>Get in touch</h6>
               <p class="mb-1"><strong>Email:</strong> <a href="mailto:supriyabidanta21@gmail.com">supriyabidanta21@gmail.com</a></p>
-              <p class="mb-1"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/supriyabidanta" target="_blank">linkedin.com/in/supriyabidanta</a></p>
+              <p class="mb-1"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/supriya-bidanta" target="_blank">linkedin.com/in/supriya-bidanta</a></p>
               <p class="mb-1"><strong>GitHub:</strong> <a href="https://github.com/supriyabidanta" target="_blank">github.com/supriyabidanta</a></p>
-              <p class="mb-1"><strong>Resume:</strong> <a href="Supriya-Bidanta-Resume.pdf" target="_blank">Download PDF</a></p>
             </div>
           </div>
         </div>
